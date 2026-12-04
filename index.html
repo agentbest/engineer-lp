@@ -373,6 +373,19 @@
   .abwhy b{display:block;font-weight:800;font-size:1.02rem;line-height:1.55;color:var(--ink)}
   .abwhy p{margin:6px 0 0;font-size:.94rem;line-height:1.8;color:var(--ink-soft)}
 </style>
+  <style>
+    .lp-photo {
+      display: block;
+      width: min(calc(100% - 40px), 760px);
+      height: auto;
+      margin: clamp(24px, 4vw, 48px) auto 0;
+      border-radius: 14px;
+    }
+    .lp-photo--hero { width: min(calc(100% - 40px), 920px); }
+    @media (max-width: 600px) {
+      .lp-photo { width: calc(100% - 32px); border-radius: 10px; }
+    }
+  </style>
 </head>
 <body>
 <header class="nav">
@@ -447,6 +460,7 @@
         </div>
       </div>
     </div>
+    <img class="lp-photo lp-photo--hero" src="./lp-images/hero.webp" width="1440" height="960" alt="初めてのソフトウェア開発に取り組む転職希望者" fetchpriority="high" decoding="async">
   </section>
 
   <!-- ============ REALITY ============ -->
@@ -592,6 +606,7 @@
         </div>
       </div>
     </div>
+    <img class="lp-photo" src="./lp-images/context.webp" width="1200" height="800" alt="開発したプロジェクトをチームに説明する若手エンジニア" loading="lazy" decoding="async">
   </section>
 
   <!-- ============ ROADMAP ============ -->
@@ -612,6 +627,7 @@
         私たちは、この3年目の転職まで見据えて1社目をご提案します。<b style="color:var(--ink)">入社したら終わり、にはしません。</b>
       </p>
     </div>
+    <img class="lp-photo" src="./lp-images/detail.webp" width="1200" height="800" alt="先輩エンジニアと一緒に開発する若手" loading="lazy" decoding="async">
   </section>
 
   <!-- ============ STUDY ============ -->
